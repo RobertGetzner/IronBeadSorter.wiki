@@ -1,6 +1,9 @@
 # Iron Beads Color Sorting Machine
 
 ### Project Description
+
+video of my machine at work: https://youtu.be/-1g7FlirL24?si=2sxevFrEANPfYl3M
+
 Inspired by the challenge of sorting mixed-up iron beads, this project presents an innovative Iron Beads Color Sorting Machine. The machine utilizes an USB camera connected to a PC, OpenCV for image processing, and an Arduino UNO with EasyStepper shields to control two stepper motors.
 
 The machine operates by analyzing images from the USB camera for circular shapes, masking the found circles, and comparing the remaining histogram to histograms of training images. These training images are created using the same machine but with slightly different Python coding. The color class similarity threshold was determined through a series of experiments.
